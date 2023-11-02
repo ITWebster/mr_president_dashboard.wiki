@@ -1,6 +1,6 @@
 Database Tables:
 
-[[mrp_tturn]]
+[[mrp_turn]]
 
 [[mrp_phase]]
 
